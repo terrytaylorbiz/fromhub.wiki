@@ -1,56 +1,8 @@
 terryr custom side bar
-
-{{Sidebar
-| name = {{subst:PAGENAME}}
-| class =            
-| wraplinks =        <!-- "true" otherwise (default:) omit -->
-| float =
-| templatestyles = 
-| child templatestyles = 
-| grandchild templatestyles = 
-
-| outertitleclass = 
-| outertitle = 
-
-| topimageclass = 
-| topimage = 
-| topcaption = 
-
-| pretitleclass = 
-| pretitle = 
-
-| titleclass = 
-| title = 
-
-| imageclass = 
-| image = 
-| caption = 
-
-| headingclass = 
-| contentclass = 
-
-| aboveclass = 
-| above = 
-
-| heading1 = 
-| heading1class = 
-| content1 = 
-| content1class = 
-
-| heading2 = 
-| heading2class = 
-| content2 = 
-| content2class = 
-
-| heading3 = 
-| heading3class = 
-| content3 = 
-| content3class = 
-
-<!-- (omitting infinite heading/content parameters) -->
-
-| belowclass = 
-| below = 
-| navbar = 
-
-}}
+  * [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+  * [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
+  * [Usage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+    * [Tutorial mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Init mode](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
+    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+  * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
